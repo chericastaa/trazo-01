@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trazo 01 | Concepto de zapatilla</title>
+    <meta name="description" content="Propuesta de diseño no oficial: una zapatilla que nace de un boceto, se teje, se cose y gira en 3D mientras bajás." />
+    <meta property="og:title" content="Trazo 01 | Concepto de zapatilla" />
+    <meta property="og:description" content="Del boceto a la zapatilla terminada, paso a paso mientras bajás." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0b0b0a" />
+  </head>
+  <body>
+    <header class="tope">
+      <a class="marca" href="#">
+        <img id="logo" alt="Logo" hidden />
+        <span>Concepto</span>
+      </a>
+      <span class="cuenta"><b id="paso">01</b> / 05</span>
+    </header>
+    <div class="barra"><i id="avance"></i></div>
+
+    <main>
+      <section class="pista">
+        <div class="fijo">
+          <canvas id="lienzo"></canvas>
+          <div class="cuadro"></div>
+          <svg id="trazos" aria-hidden="true"></svg>
+        </div>
+
+        <div class="pasos">
+          <article class="paso">
+            <div class="caja">
+              <span class="num">01 Boceto</span>
+              <h2>Todo empieza con una línea.</h2>
+              <p>Lápiz, papel y una idea que todavía se mueve.</p>
+            </div>
+            <span class="bajar">Bajá para empezar</span>
+          </article>
+          <article class="paso">
+            <div class="caja">
+              <span class="num">02 Tela</span>
+              <h2>Cada panel, su tejido.</h2>
+              <p>Capellada, suela, refuerzos, lengüeta y cordones. Cada pieza baja y se pega en su lugar.</p>
+            </div>
+          </article>
+          <article class="paso">
+            <div class="caja">
+              <span class="num">03 Hilo</span>
+              <h2>Puntada por puntada.</h2>
+              <p>La aguja recorre cada borde y une las piezas.</p>
+            </div>
+          </article>
+          <article class="paso">
+            <div class="caja">
+              <span class="num">04 Detalles</span>
+              <h2>Lista para pisar.</h2>
+              <p>Suela firme sobre cualquier terreno.</p>
+            </div>
+          </article>
+          <article class="paso final">
+            <div class="caja">
+              <span class="num">05 Lista</span>
+              <h1 class="titulo"><span>Trazo</span> <em>01</em></h1>
+              <p>Nacida de un boceto. Hecha para andar.</p>
+              <ul class="datos">
+                <li><b>5</b> piezas</li>
+                <li><b>1</b> boceto</li>
+                <li><b>100%</b> concepto</li>
+              </ul>
+              <button class="boton" id="ver" type="button">Ver modelo <i aria-hidden="true">&rarr;</i></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="pie">
+        <p>Concepto no oficial. Propuesta de diseño.</p>
+        <p class="credito">Modelo 3D: Materials Variants Shoe de Shopify, licencia CC BY 4.0.</p>
+      </footer>
+    </main>
+
+    <div class="modo">
+      <p>Arrastrá para girarla</p>
+      <button class="boton" id="volver" type="button">Volver</button>
+    </div>
+    <div class="grano"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
